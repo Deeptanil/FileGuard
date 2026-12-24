@@ -1,4 +1,4 @@
-# FileGuard — Secure Temporary File Sharing with Integrity Monitoring and Digital Forensics
+![FileGuard](.github/social-preview.png)
 
 [![Automated Security Test Suite](https://img.shields.io/badge/Security_Tests-37%2F37_Passed-10B981?style=for-the-badge&logo=pytest&logoColor=white)](tests/)
 [![Python Version](https://img.shields.io/badge/Python-3.11_|_3.12_|_3.14-3B82F6?style=for-the-badge&logo=python&logoColor=white)](run.py)
